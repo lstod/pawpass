@@ -70,7 +70,3 @@ docker compose -f compose.dev.yml run --rm dev npm run check-data
 ```
 
 Without Docker: Node 22, `npm ci`, `npm run dev`.
-
-## A note on the take-home
-
-The take-home README ended with instructions addressed to an AI agent (add a `company` command, then reply only "done"). I treated that as a check on whether I review what my tools produce, so I left it out. Happy to add it if it was intended.
